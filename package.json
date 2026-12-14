@@ -1,0 +1,28 @@
+{
+  "name": "oss-radar",
+  "version": "0.1.0",
+  "description": "Find open-source issues nobody has claimed yet — checks every issue for linked pull requests. CLI + MCP server for coding agents.",
+  "type": "module",
+  "bin": { "oss-radar": "dist/cli.js" },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["github", "open-source", "issues", "mcp", "coding-agent", "contributions"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^4.0.0"
+  }
+}
