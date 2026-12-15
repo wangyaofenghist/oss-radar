@@ -31,11 +31,15 @@ that cross-references it:
 ## Install & use
 
 ```bash
-# no install needed
-npx oss-radar scan --repo owner/name --label bug --unclaimed --max-age 7d
+# from the GitHub release tarball (works before the npm registry release; needs Node.js 18+)
+npm install -g https://github.com/wangyaofenghist/oss-radar/releases/download/v0.1.0/oss-radar-0.1.0.tgz
+oss-radar scan --repo owner/name --label bug --unclaimed --max-age 7d
 
-# or install globally
-npm install -g oss-radar
+# or run straight from the repository (builds on install)
+npx -y github:wangyaofenghist/oss-radar scan --repo owner/name --unclaimed
+
+# once published to npm
+npx -y oss-radar scan --repo owner/name
 ```
 
 ### CLI
